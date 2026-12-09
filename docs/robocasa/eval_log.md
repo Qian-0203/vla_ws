@@ -237,6 +237,16 @@ Design and condition definitions: `docs/robocasa/plan.md`. Machine and environme
   verified) and the smoke run; laptop `~/vla_results_backup/robocasa/` (verified 2026-11-16); repo
   `results/robocasa/<run_id>/`. Not yet on HF.
 
+## 2026-12-09 — Records: the 2026-11-15 runs backed up to HF; `berkeley-3` unreachable
+
+- `berkeley-3` stopped answering SSH between 2026-12-04 and 2026-12-09. On 2026-12-04 all 6 RoboCasa runs there were
+  checked against the laptop copies (same `SHA256SUMS` and file counts), and the cell lists, setup and server logs and
+  the server's `robocasa_lang` copy were copied to `~/vla_results_backup/berkeley-3_workspace_2026-12-04/`.
+- 2026-12-09: `20261115-1619_robocasa_pi05_smoke_berkeley3` and `20261115-1620_robocasa_pi05_screen_berkeley3`
+  uploaded from the laptop copy to HF `Qian0203/vla_ws-eval-results`, `robocasa/<run_id>/` (and the workspace folder to
+  `workspace/berkeley-3_workspace_2026-12-04/`); remote file count equals the local one. Approval: user, in chat,
+  2026-12-09. Supersedes "Not yet on HF" in the 2026-11-15 entry.
+
 ---
 
 ## Servers & environments (maintained in place)
