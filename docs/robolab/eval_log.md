@@ -223,3 +223,17 @@ Recorded on 2026-11-15; the runs themselves are from 2026-11-04 (times below fro
 - **Files:** server `/mnt/dt-vol-00494956a3ff3a063-20000G/qian/robolab_ws/runs/20261115-1617_*` (15 runs, 5.1 GB incl.
   videos) and the smoke run; laptop `~/vla_results_backup/robolab/` (verified); repo `results/robolab/<run_id>/`
   (`run.json`, `episodes.jsonl`, `summary.csv`, `SHA256SUMS`). Not yet on HF.
+
+### 2026-12-09 — Records: the 2026-11-15 runs backed up to HF; `berkeley-3` unreachable
+
+- `berkeley-3` stopped answering SSH (connection timeout) between 2026-12-04 and 2026-12-09. Before that, on
+  2026-12-04, all 36 RoboLab runs there were checked against the laptop copies (`~/vla_results_backup/robolab/`: same
+  `SHA256SUMS` and file counts), and the non-run material (launch scripts, logs, the server's `robolab_lang` copy with
+  the Apptainer `run_option_a.sh`, Wen-Han's setup scripts) was copied to
+  `~/vla_results_backup/berkeley-3_workspace_2026-12-04/` and checked byte for byte.
+- 2026-12-09: the 15 runs `20261115-1617_robolab_pi05_ext-*` and `smoke_robolab_pi05_ext-size-swapped_berkeley3_default`
+  uploaded from the laptop copy to HF `Qian0203/vla_ws-eval-results`, `robolab/<run_id>/`, and the workspace folder to
+  `workspace/berkeley-3_workspace_2026-12-04/`; remote file count equals the local one for every folder. Approval:
+  user, in chat, 2026-12-09. Supersedes "Not yet on HF" in the 2026-11-15 entry.
+- Not recoverable from our copies if the volume is gone: the raw output of the 2026-10-28 Option A screen
+  (Wen-Han's folder on the same volume; records only, in `results/robolab/20261028-*`).
